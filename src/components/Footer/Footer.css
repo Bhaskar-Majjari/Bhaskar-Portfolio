@@ -1,0 +1,92 @@
+
+.footer {
+  width: 100%;
+  padding: 25px 6%;
+  background: transparent;
+  border-top: 1px solid rgba(0, 255, 156, 0.15);
+}
+
+.footer-container {
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  align-items: center;
+  gap: 20px;
+}
+
+.footer-socials {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.footer-socials a,
+.back-to-top {
+  color: #9CA3AF;
+  font-size: 11px;
+  letter-spacing: 1px;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.footer-socials a:hover,
+.back-to-top:hover {
+  color: #00FF9C;
+}
+
+.footer-logo {
+  color: #E5E7EB;
+  font-family: "Chakra Petch", sans-serif;
+  font-size: 19px;
+  font-weight: 700;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+
+
+.back-to-top {
+  justify-self: end;
+  white-space: nowrap;
+}
+
+.back-to-top span {
+  color: #00FF9C;
+  font-size: 17px;
+  margin-left: 5px;
+}
+
+@media (max-width: 850px) {
+  .footer-container {
+    grid-template-columns: 1fr 1fr;
+    row-gap: 22px;
+  }
+
+  .footer-socials {
+    grid-column: 1 / -1;
+    justify-content: center;
+  }
+
+  .footer-logo {
+    justify-self: start;
+  }
+
+  .back-to-top {
+    justify-self: end;
+  }
+}
+
+@media (max-width: 480px) {
+  .footer-socials {
+    gap: 13px;
+  }
+
+  .footer-socials a,
+  .back-to-top {
+    font-size: 10px;
+  }
+
+  .footer-logo {
+    font-size: 16px;
+  }
+}

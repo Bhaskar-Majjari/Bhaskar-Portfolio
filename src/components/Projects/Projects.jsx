@@ -17,6 +17,7 @@ function Projects() {
         "JavaScript",
         "HTML5",
         "CSS3",
+        "Material-UI",
       ],
     },
 

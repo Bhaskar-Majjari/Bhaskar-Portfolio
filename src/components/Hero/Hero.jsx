@@ -1,4 +1,5 @@
 import "./Hero.css";
+import { RESUME_DOWNLOAD_URL } from "../../constants/links";
 
 function Hero() {
   return (
@@ -75,7 +76,7 @@ function Hero() {
             </a>
 
             <a
-              href="/BHASKAR_MAJJARI_RESUME.pdf"
+              href={RESUME_DOWNLOAD_URL}
               className="secondary-button"
               download
             >

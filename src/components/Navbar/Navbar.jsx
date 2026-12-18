@@ -1,4 +1,5 @@
 import "./Navbar.css";
+import { RESUME_VIEW_URL } from "../../constants/links";
 
 function Navbar() {
   return (
@@ -23,7 +24,7 @@ function Navbar() {
         <div className="navbar-actions">
 
           <a
-          href="/public\BHASKAR_MAJJARI_RESUME.pdf"
+          href={RESUME_VIEW_URL}
           target="_blank"
           rel="noopener noreferrer"
           className="resume-link"
